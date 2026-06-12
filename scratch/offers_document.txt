@@ -1,0 +1,897 @@
+
+HYPERWRITE
+COMPLETE OFFERS DOCUMENT
+Every offer, every problem, every price, every outreach and onboarding system
+Confidential — HyperWrite Agency  |  Chennai, India  |  Serving UK · US · Europe · India
+
+TABLE OF CONTENTS
+SECTION A — Core Service Offers (Built from Existing Clients)
+Offer 1: AI Voice Calling Agent — For Appointment-Driven Businesses
+Offer 2: AI Chatbot & Conversational System — For Lead Capture & Sales
+Offer 3: Ecommerce AI Platform — For Online Stores
+Offer 4: Custom CRM & Operations AI — For Admin-Heavy Businesses
+Offer 5: AI Lead Generation Platform — For B2B Pipeline
+
+SECTION B — Sector-Specific Offers (UK, US, Europe, India)
+Offer 6: AI Intake & Follow-Up System for Law Firms
+Offer 7: AI System for Financial Services & Mortgage Brokers
+Offer 8: AI System for Home Services & Trades
+Offer 9: Veterinary Clinic Revenue Recovery System
+Offer 10: Recruitment Agency AI System
+Offer 11: Freight Broker & Logistics AI System
+Offer 12: Letting Agent & Estate Agent AI System
+Offer 13: Home Care & Domiciliary Care AI System
+Offer 14: Funeral Home AI System
+
+SECTION C — Autopilot & Agency Systems
+Offer 15: AI Appointment Engine Package
+Offer 16: AI Lead Conversion System Package
+Offer 17: AI Operations Overhaul Package
+Offer 18: AI SDR Rental (Replace Your Sales Team)
+Offer 19: The Website Hunter — Autopilot Client Acquisition Machine
+Offer 20: Industry SaaS Replicator
+
+
+  SECTION A — CORE SERVICE OFFERS  
+  Built and proven with real clients. Ready to sell to anyone in the same industry.  
+  OFFER 1    |  AI VOICE CALLING AGENT
+  For hospitals, clinics, dental practices, physio — any appointment-driven business     $8K–$22K One-Time  |  $800–$2,000/mo Retainer
+⚠ THE PROBLEM
+Every service business that runs on appointments is bleeding revenue in silence. After-hours calls go to voicemail. No-shows are never chased. Patients call three clinics and book with whoever responds first — which is almost never the clinic that missed their call at 7pm. Front desk staff answer phones all day but generate zero revenue from that work. The business is open 8–9 hours but the world books 24.
+Missed calls after hours = missed appointments = direct revenue loss
+No-show rate of 10–30% across healthcare — each slot costs $80–$300
+Staff spending 3–5 hours/day answering phones that could be automated
+No outbound reminder or re-booking system — no-shows never rescheduled
+Prescription refill, follow-up, and recall outreach done manually or not at all
+💸 WHAT THIS PROBLEM COSTS THEM
+A clinic seeing 40 patients/day with a 20% no-show rate is losing 8 appointments every day. At $120 per appointment that is $960/day or $250,000+ per year in empty slots. Add after-hours missed calls (typically 15–25% of all inbound calls) and the number grows further. This is the figure you put in front of them on a discovery call.
+No-shows: $30K–$250K per year depending on clinic size
+Missed after-hours calls: $40K–$120K per year in lost bookings
+Receptionist salary: $28K–$45K/year for work that is 80% automatable
+Total annual leak: $100K–$400K for a mid-size clinic
+⚙ WHAT YOU BUILD
+AI voice agent (built on VAPI) handling all inbound calls 24/7 in natural conversation
+Outbound reminder calls — day before, morning of, 1 hour before appointment
+No-show re-booking — immediate outbound call when patient misses slot
+Prescription refill and recall outreach campaign (outbound)
+Real-time calendar integration — books directly, no double bookings
+Multilingual support — English, Tamil, Hindi, and more
+Full call log, transcript, and weekly analytics dashboard
+Human escalation for emergencies or complex queries only
+WhatsApp and SMS reminder backup for voice non-responders
+📬 HOW TO REACH THEM
+Build your list
+Google Maps search 'dental clinic [city]' or 'physiotherapy [city]'. Filter for 3.5+ star businesses with 20+ reviews — proves they're active. Scrape with Clay or Scrap.io. Enrich with owner email and phone. Target independent practices, not hospital chains.
+Signal to look for first
+Google reviews saying 'hard to reach', 'missed my call', 'didn't pick up' — these are your hottest prospects. DM or email the owner that same day.
+Cold email Day 1
+Subject: '[Clinic name] — do you know how many bookings you missed last week?' — 3 lines. State the missed-call stat for their sector. Say you fixed it for a similar clinic. One CTA.
+LinkedIn DM Day 3
+'Dr [Name] — sent you an email about missed after-hours calls. Worth 15 minutes to show you what we built for a similar practice?'
+SMS Day 5 if no reply
+'Hi [Name], sent you an email about [clinic name]. We built a system that handles your after-hours calls automatically — saves £40K/yr for most clinics. Worth a quick look?'
+Cold call Day 7
+Call the practice directly. Ask for the owner/practice manager. Opener: 'I work specifically with [clinics/dentists] on missed appointments and after-hours calls. We reduced a clinic's no-show rate by 40% in 30 days. Is that something worth 15 minutes?'
+Follow-up Day 14
+Send one-page PDF: 'The 5 Revenue Leaks in [Dental/Physio/Healthcare] Practices — and the AI system that fixes all 5.' End with Calendly link.
+✅ HOW TO ONBOARD THEM
+Day 0 — Contract + 50% deposit
+Send contract, invoice, welcome email. Create shared Notion workspace. WhatsApp group. Kickoff call booked within 48hrs.
+Day 1–2 — Kickoff call (60 min)
+Understand call volume, peak hours, common enquiry types, booking system used, calendar tool, patient communication language and tone. Get API access to calendar.
+Day 3–5 — Voice agent scripting
+Write the agent's conversation flow: greeting, appointment types, qualification questions, booking confirmation, escalation logic. Share for client review and approval.
+Day 6–12 — Build and test
+Deploy VAPI agent. Integrate with calendar. Test 50+ call scenarios. Send client 2-min Loom of agent in action.
+Day 13–18 — Outbound flows
+Build reminder sequence (voice + SMS + WhatsApp). Build no-show re-booking flow. Build prescription refill outreach if needed.
+Day 19–21 — Go live
+Final 50% invoice. Go live on agreed date. Monitor first 48hrs. Send client weekly reporting dashboard setup.
+Ongoing — Monthly retainer
+Monitor call quality, update scripts, add new flows, provide monthly analytics report showing calls handled, bookings made, no-shows reduced.
+🎯 CLOSING PITCH (USE WORD FOR WORD)
+Dr [Name], a clinic your size typically misses 8–12 bookings per week after hours and loses another 15–20% to no-shows. Combined, that's roughly £60,000–£150,000 a year in revenue your team earned but never collected. We install an AI system that answers every call, books every appointment, and chases every no-show automatically. We built this for VS Hospitals in Chennai — they added a second revenue stream from prescription refill outreach within 60 days. Our fee is £12,000 once. You will recover that in the first 6–8 weeks. Want to see it live?
+📌 PROOF YOU ALREADY HAVE
+VS Hospitals, Chennai — AI voice agent live, VAPI-powered, Tanglish language, 24/7 booking across 3 branches
+AM Hospital — AI voice calling agent deployed for appointment management
+Result: after-hours bookings handled fully automatically, no-show reduction through automated reminder sequences
+🔄 Retainer / Recurring Revenue
+$800–$2,000/month for monitoring, script updates, new flow development, and monthly performance reporting. Every client retainer. Never leave without one locked in before go-live.
+
+
+  OFFER 2    |  AI CHATBOT & CONVERSATIONAL SYSTEM
+  For websites, WhatsApp, Instagram — any business losing leads between interest and first contact     $8K–$18K One-Time  |  $800–$1,800/mo Retainer
+⚠ THE PROBLEM
+A visitor lands on your website at 9pm. They have a question. There is no one there. They leave. That visitor — who was a ready buyer — is now your competitor's customer. This happens hundreds of times a month on every service business website. The owner never knows because there is no record of a conversation that never happened. Forms get filled and sit in an inbox until 9am. By then the lead has moved on.
+Website visitors leave without engaging — bounce rate averages 60–70%
+Contact form leads wait hours for a response — studies show 78% of deals go to the first responder
+WhatsApp messages from customers go unanswered for hours
+No lead qualification — sales team wastes time on tyre-kickers
+No 24/7 presence — business is effectively closed for 16 hours a day
+💸 WHAT THIS PROBLEM COSTS THEM
+A business getting 500 website visitors per month with a 2% conversion rate and a £500 average deal value is generating £5,000/month from their website. If their response time was under 10 seconds and their chatbot qualified leads properly, industry data shows conversion rates increase 3–5x. That same traffic becomes £15,000–£25,000/month. The gap is the problem you solve.
+Missed leads from after-hours website traffic: 40–60% of enquiries come outside business hours
+Average conversion rate improvement from chatbot: 200–400% (Tidio, 2024)
+Cost of missed response time: 78% of deals go to the first vendor to respond
+Manual lead qualification cost: 2–4 hours/day of sales team time on unqualified leads
+⚙ WHAT YOU BUILD
+Website chatbot — engages every visitor within 3 seconds of landing
+WhatsApp Business AI — responds to all messages instantly, 24/7
+Instagram DM automation — handles enquiries from social media
+Lead qualification flow — asks the right questions, scores the lead
+Service explanation engine — answers FAQs, explains offerings, handles objections
+CRM integration — every lead logged automatically with full conversation context
+Human handoff — sends team a summary when a genuine lead needs attention
+Booking integration — qualifies and then books calls directly to Calendly/Cal.com
+Branded voice and tone — sounds like a real team member, not a robot
+📬 HOW TO REACH THEM
+Find them
+Any business with a website and no live chat, no WhatsApp button, or a contact form that sits dead. Search: startups, SMEs, service businesses, agencies, consultancies. LinkedIn search 'founder' or 'director' + industry. Also: businesses with Google reviews saying 'didn't respond quickly' or 'hard to get in touch with'.
+Test their response time before reaching out
+Send a WhatsApp message or fill their contact form at 7pm. If no response within 1 hour, they are your prospect. Screenshot it — use it in your outreach.
+Cold email
+Subject: 'I tested [Business Name]'s contact form last night — here's what I found.' Body: 'I sent an enquiry at [time]. I didn't hear back for [X hours]. Every hour of delay costs you conversions. We fix that. 15 minutes?'
+LinkedIn DM
+'Hi [Name], quick one — do you know your current website response time? I tested it and [found X]. We built a system for Smart Start Business Solutions that responds in under 10 seconds. Worth a chat?'
+Lead magnet
+Post on LinkedIn: 'Comment CHATBOT — I'll send you a free response time audit of your website and WhatsApp.' Collect comments, DM each one with audit, end with Calendly link.
+✅ HOW TO ONBOARD THEM
+Day 0 — Contract + deposit
+Welcome pack, shared Notion workspace, kickoff call in 48hrs.
+Day 1–2 — Discovery call
+Understand: top 20 customer questions, services and pricing, tone of voice, CRM they use, booking system, WhatsApp Business account status.
+Day 3–5 — Conversation design
+Map the full chatbot conversation tree: greeting → qualification → FAQ handling → lead capture → booking → handoff. Share for approval.
+Day 6–14 — Build and train
+Build chatbot on chosen platform (Voiceflow, Manychat, or custom). Train on their content. Integrate with CRM and calendar. Test 100+ conversation scenarios.
+Day 15–19 — Deploy and refine
+Deploy on website, WhatsApp, and Instagram. Monitor first 72hrs. Refine any gaps. Client approves final version.
+Day 20–21 — Go live + training
+Full team walkthrough. Handover Loom library. Final invoice. Retainer starts.
+🎯 CLOSING PITCH
+[Name], I tested your website last night at 8pm — I filled the contact form and heard nothing until this morning. By the time you replied, that lead had already spoken to two other [businesses in your sector]. We build a system that responds in under 10 seconds, qualifies the lead automatically, and either books a call or sends your team a full context summary — all while you sleep. Smart Start now captures 3x more leads from the same traffic. Our fee is £10,000 once. When can I show you a 15-minute demo?
+📌 PROOF
+Smart Start Business Solutions — AI chatbot live on website and WhatsApp
+Lead qualification automated — team receives only pre-qualified, context-rich handoffs
+Response time: hours → under 10 seconds
+Jammi Pharma — chatbot handling product queries, returns, and upsells
+🔄 Retainer / Recurring Revenue
+$800–$1,500/month for monitoring, conversation updates, new FAQ additions, and monthly conversion rate reporting.
+
+
+  OFFER 3    |  ECOMMERCE AI PLATFORM
+  For pharma, healthcare retail, consumer products — any online store losing repeat revenue     $12K–$25K One-Time  |  $1,200–$2,500/mo Retainer
+⚠ THE PROBLEM
+An ecommerce store that generates traffic but does not convert it, retain it, or maximise it is leaving the majority of its potential revenue uncollected. The average ecommerce cart abandonment rate is 70%. The average store converts 1–3% of visitors. The average customer never buys again because there is no re-engagement system. And the support team is answering the same product questions 50 times a day by hand.
+70% cart abandonment rate — industry standard, almost no businesses recover it
+1–3% conversion rate on most ecommerce sites — AI recommendations can double this
+Only 32% of customers make a second purchase without proactive re-engagement
+Support team answering repeat questions manually — 2–4 hours/day wasted
+No upsell or cross-sell system — average order value never maximised
+💸 WHAT THIS PROBLEM COSTS THEM
+A pharma ecommerce store doing ₹50 lakhs/month in revenue with a 70% cart abandonment rate is leaving ₹35 lakhs/month on the table in abandoned carts alone — even recovering 10% of those carts with automation adds ₹3.5 lakhs/month. Add re-engagement of dormant customers and product upsell and the total recoverable revenue is typically 15–25% of current revenue.
+Abandoned cart recovery potential: 10–15% of total revenue on automation alone
+Repeat purchase increase from re-engagement: 20–40% uplift
+Average order value increase from recommendations: 15–25%
+Support cost reduction: 60–80% of ticket volume eliminated
+⚙ WHAT YOU BUILD
+AI product recommendation engine — based on purchase history, browsing, and category affinity
+Intelligent chatbot — handles product queries, order status, returns, and upsells
+Abandoned cart recovery flow — WhatsApp and email, triggered within 30 minutes of abandonment
+Dormant customer re-engagement system — identifies and re-activates buyers at 30, 60, 90-day intervals
+Post-purchase follow-up — review request, reorder reminder, complementary product suggestion
+Inventory intelligence — flags low stock on high-performing products
+Customer analytics dashboard — LTV, churn risk, product performance
+📬 HOW TO REACH THEM
+Find them
+Search: pharma ecom, healthcare supplements, Ayurvedic brands, consumer goods — any product-based business with a Shopify, WooCommerce, or custom store. In India: Indiamart sellers, JustDial business listings. UK/US: Shopify app store reviews, Instagram shop businesses.
+Signal to look for
+No live chat on the website. No WhatsApp button. Products with no reviews despite being live for months. Instagram shop with engagement but no follow-up DM system.
+Cold email hook
+Subject: '[Store name] — your cart abandonment rate is probably costing you ₹3–5 lakhs/month.' Body: State the 70% industry stat. Say you recovered ₹X for a similar pharma store. One CTA.
+LinkedIn
+Target: ecommerce directors, heads of digital, founders of D2C brands. Message: 'Quick one — do you have an abandoned cart recovery system running right now? If not, you're leaving significant monthly revenue uncollected. We fixed this for a pharma ecom brand — worth 20 minutes?'
+✅ HOW TO ONBOARD THEM
+Day 0–2
+Contract, deposit, kickoff call. Get: store access (Shopify/WooCommerce), WhatsApp Business API credentials, top 50 product FAQ list, customer communication tone guide.
+Day 3–7
+Audit current conversion funnel. Map top 20 customer questions. Design chatbot conversation flow and product recommendation logic. Share for approval.
+Day 8–16
+Build and train chatbot. Set up abandoned cart triggers. Build re-engagement sequences. Integrate recommendation engine. Test all flows end-to-end.
+Day 17–21
+Go live. Monitor first week. Show client week-1 recovery dashboard. Lock in retainer.
+🎯 CLOSING PITCH
+Right now, 70% of people who add to your cart are leaving without buying. You have already paid to acquire those customers — through ads, SEO, word of mouth. The money is in the cart. We install a system that chases every abandoned cart via WhatsApp within 30 minutes, re-engages every customer who hasn't bought in 60 days, and recommends complementary products at checkout. For Jammi Pharma we added a second revenue stream they were not collecting at all. Our fee is ₹12,00,000 once. Based on your traffic, you will recover that in under 90 days.
+📌 PROOF
+Jammi Pharma — full AI layer: chatbot, abandoned cart recovery, product recommendations, dormant customer re-engagement
+Customer support queries handled automatically — zero manual ticket handling for standard queries
+Repeat purchase rate increased through automated re-engagement sequences
+🔄 Retainer / Recurring Revenue
+$1,200–$2,000/month for cart recovery monitoring, campaign optimisation, new product training, and monthly revenue attribution report.
+
+
+  OFFER 4    |  CUSTOM CRM & OPERATIONS AI
+  For chit funds, NBFCs, financial services, any admin-heavy business running on spreadsheets     $20K–$40K One-Time  |  $1,500–$3,500/mo Retainer
+⚠ THE PROBLEM
+A business managing 200+ active accounts on spreadsheets is not a business — it is a crisis waiting to happen. Payment deadlines are missed. Compliance documents are assembled manually at 11pm before audits. Staff spend 40–60% of their day doing repetitive data entry that a system should handle. There is no real-time view of the business. The owner cannot make decisions because they cannot see the data. The larger the business grows, the worse this gets.
+100+ manual working hours per month on tasks that are identical every week
+No real-time dashboard — owner is always running blind
+Payment follow-up missed = cash flow problems and member complaints
+Compliance documentation assembled manually = risk of errors and penalty
+Scaling the business means hiring more admin staff — wrong direction
+💸 WHAT THIS PROBLEM COSTS THEM
+For a chit fund managing 500 members, manual payment tracking and admin costs 3–4 staff salaries. At ₹25,000/month per staff member that is ₹75,000–₹1,00,000/month in salaries for work that an AI system can handle automatically. On top of that, missed payment follow-ups cost real cash — even a 5% default rate on a ₹1 crore book is ₹5 lakhs in missed collections.
+Admin staff salary savings: ₹75K–₹1.5L/month for 3–5 staff
+Missed payment recovery: 3–8% of total book value per month
+Compliance penalty risk: ₹50K–₹5L per audit finding
+Owner time recovered: 20–30 hours/week back to growth activities
+⚙ WHAT YOU BUILD
+Purpose-built CRM for the exact operational model — not adapted from Salesforce or HubSpot
+Member/client account management — full lifecycle from onboarding to closure
+Automated payment tracking — due date alerts, reminder sequences, overdue escalation
+Dunning system — automated payment follow-up via SMS, WhatsApp, and email
+Auction scheduling and management (for chit funds)
+Compliance document generation — auto-produces required documents at each stage
+Live management dashboard — every account, payment, obligation, and flag in real time
+Audit trail and regulatory reporting — one-click report generation
+Staff task assignment and tracking — no manual coordination
+📬 HOW TO REACH THEM
+Find them in India
+Nidhi companies, chit fund operators, NBFC registration databases, cooperative societies. LinkedIn: 'managing director chit fund', 'NBFC founder'. WhatsApp groups for CA networks — they know every NBFC and chit fund operator in their city.
+Find them UK/EU
+Accountancy firms, property management companies, care agencies — same problem, different industry. LinkedIn search 'director accountancy firm' or 'managing director care agency'.
+Signal to look for
+Job posting for 'accounts executive' or 'operations coordinator' = they are hiring humans to do what AI should do. Contact the owner the same day with this exact angle.
+Cold email
+Subject: 'Before you hire that accounts executive — see what we built for Pannasuna Chit Funds.' Body: State the 100 hours/month saved. Say you can do the same for their operation. One CTA.
+WhatsApp outreach (India)
+More effective than email for Indian SME owners. Short message: 'Hi [Name], we built a complete CRM for Pannasuna Chit Funds that saved them 100+ working hours/month. Built specifically for [chit funds/NBFCs]. Worth a 15-minute call?'
+✅ HOW TO ONBOARD THEM
+Day 0–2
+Contract, deposit, kickoff call. Get: full list of current spreadsheets and files, member/client data export, existing compliance requirements, staff workflow walkthrough.
+Day 3–7
+Deep audit of entire operation. Map every workflow: member onboarding, payment cycle, auction/chit process, compliance reporting, staff task assignment. Present system architecture for approval.
+Day 8–21
+Build CRM. Build payment automation. Build dashboard. Weekly check-ins with client showing progress. Client tests each module in staging.
+Day 22–28
+Data migration — import all existing member/client data. Test with live data. Resolve any edge cases. Staff training sessions recorded as Looms.
+Day 29–30
+Go live. Parallel run with old system for 7 days if needed. Final invoice. Retainer starts. Monthly review call scheduled.
+🎯 CLOSING PITCH
+[Name], right now your team is spending [X hours] a week on payment tracking, reminder calls, and document preparation. That is [₹X/month] in salary for work that a system can do in seconds. We built this exact system for Pannasuna Chit Funds — they saved 100 working hours in the first month. We can build the same for your operation. The investment is ₹20,00,000 once. You recover that in the first 4–6 months in saved salary alone — and then it runs forever for a monthly retainer. When can we do a 20-minute call?
+📌 PROOF
+Pannasuna Chit Funds — 100+ working hours saved per month, purpose-built CRM, payment automation, compliance generation, live dashboard
+IT company client — web scraper for high-intent customer identification (custom operations AI)
+🔄 Retainer / Recurring Revenue
+$1,500–$3,500/month for system maintenance, new feature development, staff support, data integrity monitoring, and monthly performance report.
+
+
+  OFFER 5    |  AI LEAD GENERATION PLATFORM
+  For B2B companies, agencies, SaaS — anyone who needs pipeline without a sales team     $15K–$30K Build  |  $3,000–$6,000/mo Retainer
+⚠ THE PROBLEM
+Building a consistent, qualified pipeline requires prospecting, researching, writing, sending, following up, and qualifying — before a single revenue conversation happens. Most B2B businesses are doing this manually, inconsistently, or not at all. The ones doing it manually have people spending 60–70% of their time on work that produces zero revenue: list building, email writing, chasing non-responders. The ones not doing it are relying on referrals and hoping the phone rings.
+Manual prospecting: 4–6 hours per SDR per day produces 20–50 contacts
+Manual email writing: personalisation at scale is impossible for humans
+50% of leads never followed up more than once — most deals close on touch 5–9
+Human SDR: $110K–$139K/year fully loaded, books 8–15 meetings/month
+No system = no pipeline = feast-and-famine revenue cycle
+💸 WHAT THIS COSTS THEM
+A company paying $120,000 per year for a human SDR who books 10 meetings per month is paying $1,000 per meeting. Their AI SDR equivalent costs $3,000–$5,000 per month, books 30–60 meetings per month, and works 24/7 with zero sick days. The saving is $60,000–$80,000 per year with triple the output. That is the pitch.
+Human SDR cost: $110K–$139K/year fully loaded
+AI SDR cost: $36K–$60K/year (tool costs + your retainer)
+Output comparison: AI researches 1,000 accounts/day vs 50 for human
+Email volume: AI sends 5,000+ personalised emails/week vs 100 human
+Conversion rate advantage: 7x higher reported by early AI SDR adopters (Landbase)
+⚙ WHAT YOU BUILD
+ICP-matched prospect identification from Google Maps, LinkedIn, Apollo, industry directories
+Enrichment layer — owner name, direct email, LinkedIn profile, company size, website, pain signals
+AI email writer — unique, personalised message for every prospect using research data
+Multi-channel sequences — email, LinkedIn DM, SMS, AI voice drop
+AI qualifier — handles replies, answers objections, books calls to calendar
+Pre-call briefing — you receive a 1-page briefing before every call
+Pipeline CRM — every prospect tracked through stages
+Weekly reporting — reply rate, open rate, calls booked, pipeline value
+📬 HOW TO REACH THEM
+Find them
+B2B companies with no consistent outbound. Signs: small sales team (1–5 people), LinkedIn shows no BDR/SDR roles, company growing but slowly, founder says 'we rely on referrals mostly'. Target: SaaS companies, agencies, consultancies, professional services, logistics companies.
+Signal to look for
+Job posting for 'SDR', 'BDR', or 'business development manager' = they are trying to solve pipeline. Contact them the day the posting goes live with your angle.
+Cold email
+Subject: 'Before you hire that SDR — we built a system that does 10x the work for 1/3 the cost.' Body: State the SDR cost math. Mention FixDirect. One CTA.
+LinkedIn DM
+'Hi [Name], noticed you're [hiring an SDR / growing your sales team]. We built FixDirect a fully automated outbound system that books 30–60 qualified calls per month without a sales team. Would it be worth a 20-minute call before you hire?'
+✅ HOW TO ONBOARD THEM
+Day 0–2
+Contract, deposit, kickoff. Get: ICP definition, offer details, best-performing email copy (if any), LinkedIn Sales Navigator access, CRM access.
+Day 3–5
+Build ICP list — 500 prospects to start. Research and enrich. Write 5 email variants. Test subject lines. Set up sending infrastructure (warmed inboxes).
+Day 6–14
+Launch sequence to first 500 prospects. Monitor reply rates daily. Iterate copy based on performance. Set up LinkedIn outreach in parallel.
+Day 15–21
+AI qualifier handling all replies. Call bookings starting. Share weekly report with client. Scale to 1,000+ new prospects per week.
+Ongoing
+Weekly prospect refresh. Monthly copy refresh. Quarterly ICP review. All reporting automated — client receives dashboard every Monday.
+🎯 CLOSING PITCH
+Right now you have [X people] spending most of their time finding contacts, writing emails, and chasing people who never reply. That is $[X]/year in salary for work that earns nothing directly. We replace that entire workflow with an AI system that researches 1,000 accounts per day, sends personalised outreach across email and LinkedIn, follows up automatically on every non-response, and books qualified meetings to your calendar — 24/7. We built this for FixDirect. They now have a consistent pipeline running without a sales team. Our build fee is $25,000 and the retainer is $4,000/month. You are saving at least $80,000/year on the SDR you were about to hire, and getting 3x the output. When shall we start?
+📌 PROOF
+FixDirect — fully automated AI lead generation platform live
+Prospect scraping, personalised AI outreach, multi-touch follow-up, calendar booking — all automated
+IT company — web scraper for high-intent customer identification
+🔄 Retainer / Recurring Revenue
+$3,000–$6,000/month for ongoing prospect sourcing, message optimisation, system maintenance, reply handling, and weekly pipeline reporting.
+
+
+  SECTION B — SECTOR-SPECIFIC OFFERS  
+  High-pain industries where the problem costs 20–50% of revenue. Owner is actively looking.  
+OFFER 6 — AI INTAKE & FOLLOW-UP SYSTEM FOR LAW FIRMS
+  Deal Size: $15K–$30K  |  Retainer: $1,500–$2,500/mo  |  Markets: UK · US  
+
+The Problem
+Law firms bill $300–$600/hour but are losing that same money every day through missed consultations, manual intake, and leads that go cold. A personal injury firm that misses a consultation enquiry at 7pm has lost a case worth $5,000–$50,000. Their intake is a receptionist and a form. Their follow-up is a paralegal with a to-do list. Their document prep eats hours of attorney time that should be billing time.
+Missed consultation bookings — no 24/7 intake system
+Leads from Google and referrals go cold with zero automated follow-up
+Document prep (case summaries, intake forms, client letters) takes 3–5 hours per attorney per week
+Case status tracking is manual — attorneys spend time on admin instead of billable work
+Client communication is reactive — clients call constantly asking for updates
+
+What This Costs Them
+An immigration law firm missing 5 consultations per week at $500 per consultation is losing $130,000/year in missed first meetings. Add 3 hours/week per attorney on document prep at $300/hour billing rate and that is $46,800/year per attorney in unbillable time. Total leak for a 5-attorney firm: $350,000+/year.
+
+What You Build
+24/7 AI intake bot — qualifies case type, collects details, books consultation automatically
+Automated lead follow-up — every missed call, form submission, and website enquiry gets a response in under 5 minutes
+Document summarisation AI — intake forms, evidence packs, and case notes summarised instantly
+Case status portal — clients see their case status without calling the firm
+Automated client update sequences — regular touchpoints without attorney involvement
+CRM integration with existing practice management software
+
+How to Reach Them
+Find: Google 'personal injury law firm [city]', 'immigration attorney [city]'. LinkedIn: 'managing partner', 'law firm owner'. Target: 2–25 staff, independent practices, not national chains.
+Signal: Google reviews saying 'hard to reach', 'didn't respond quickly', 'left me in the dark'. These firms have the exact problem you solve.
+Cold email: Subject: '[Firm name] — how many consultation enquiries went unanswered last week?' State that law firms miss 15–30% of after-hours enquiries. Offer 15-minute call.
+LinkedIn: 'Hi [Name], a law firm your size typically loses 5–10 consultations per week to missed after-hours calls. We built a system that captures every one. 20 minutes to show you?'
+
+Onboarding
+Day 0–2: Contract, deposit, kickoff. Get: practice management software access, intake form structure, top 20 case type questions, current client communication templates.
+Day 3–7: Design intake bot conversation flow, case qualification questions, escalation logic. Get client approval before building.
+Day 8–18: Build intake bot, follow-up sequences, document AI, case tracker. Weekly Loom updates.
+Day 19–21: Go live, staff training, Loom library handover, final invoice, retainer locked.
+The pitch: '[Firm name] has probably missed 20 consultations this month to after-hours calls alone. At $500 per consultation that is $10,000 in missed first meetings. We install a system that captures every one, qualifies the case type, and books the consultation automatically. Our fee is $18,000 once. You recover that in 6–8 weeks. Can I show you a 15-minute demo?'
+
+OFFER 7 — AI SYSTEM FOR FINANCIAL SERVICES & MORTGAGE BROKERS
+  Deal Size: $20K–$35K  |  Retainer: $2,000–$3,500/mo  |  Markets: UK · US · Canada  
+
+The Problem
+Financial advisors and mortgage brokers are buying leads for £30–£60 each and converting 8–12% of them because follow-up is slow, nurture sequences do not exist, and proposal preparation takes hours of advisor time. The average lead goes cold if not contacted within 5 minutes. The average advisor responds in 47 minutes during business hours — and never after 6pm.
+Lead qualification wastes advisor time on non-qualified prospects
+No nurture sequence — leads that are not ready to buy today are lost forever
+Proposal and quote preparation: 2–4 hours per advisor per week
+Client onboarding: 6–10 back-and-forth emails per client
+Renewal chasing: manual, inconsistent, 40% of renewals missed
+
+What You Build
+Lead qualifier bot — responds to all new leads in under 5 minutes, 24/7
+Multi-touch nurture sequence — email, SMS, WhatsApp over 30–90 days
+AI proposal builder — generates first-draft proposals from intake data in minutes
+Client onboarding workflow — document collection, expectations, compliance forms
+Renewal reminder system — automated 90-day, 60-day, 30-day renewal sequences
+CRM automation — pipeline fully visible in real time, no manual updates
+
+How to Reach Them
+Find: LinkedIn 'independent financial advisor', 'mortgage broker director'. Unbiased.co.uk and VouchedFor.co.uk directories (UK). NACFB member directory (mortgage brokers UK). Filter: 1–20 advisors, independent practice.
+Signal: Job posting for 'business development' or 'client relationship manager' = pipeline problem. LinkedIn post complaining about lead quality = your opening.
+Cold email: Subject: 'Your leads are going cold in the first 5 minutes.' State the 47-minute average response time stat. Show the revenue math. One CTA.
+Pitch angle: 'A mortgage broker we worked with was converting 8% of their leads. We installed our system — conversion went to 22% in 60 days. Same leads, 2.7x more revenue.'
+
+OFFER 8 — AI SYSTEM FOR HOME SERVICES & TRADES
+  Deal Size: $8K–$18K  |  Retainer: $600–$1,200/mo  |  Markets: US · UK · Canada  
+
+The Problem
+Home service businesses — roofing, plumbing, HVAC, solar, electrical — lose more than 50% of their leads to one simple failure: they do not call back fast enough. A homeowner with a burst pipe calls 3 plumbers. The first to respond gets the job. Most trades businesses take 3–24 hours to respond. Meanwhile, 50% of leads are never called back at all. Quote follow-up is non-existent. Google reviews are never requested. The businesses are generating revenue but leaving double the amount on the table.
+50%+ of leads never called back — they go to the competitor who responds first
+Quote follow-up rate: near zero — sent quotes expire without a single chase
+Review generation: almost no trade business systematically requests Google reviews
+Booking chaos — WhatsApp, calls, and text messages with no system
+
+What You Build
+Missed call → SMS text-back within 60 seconds — automated, 24/7
+AI quote follow-up — every sent quote chased at day 2, day 5, day 10 automatically
+Job booking system — WhatsApp flow that collects job details, address, preferred time
+Review generation bot — WhatsApp message after every completed job requesting Google review
+Route and schedule optimiser for multi-job days
+
+How to Reach Them
+Find: Google Maps 'roofing company [city]', 'solar installer [city]'. Filter for businesses with fewer than 100 Google reviews — proves they have no review system. Scrape with Clay. Call directly — these are owner-operated, owners pick up the phone.
+Cold call opener: 'Hi, is [owner name] there? Quick one — are you currently following up on every quote you send out? Most roofing businesses we speak to are missing 40–60% of their quote conversions just from lack of follow-up. We built a system that fixes that. 10 minutes to show you?'
+Cold email: Subject: 'Your quote from last Tuesday probably went cold.' Body: State that 60% of trade quotes are never followed up. Say you fix this automatically. One CTA.
+Pitch: 'Right now, when someone calls and you miss it, they call your competitor next. When you send a quote and they don't reply, you never chase it. We fix both of those things automatically. Missed call → instant text-back within 60 seconds. Sent quote → automatically chased 3 times. Our fee is £8,000 once and £600/month to run it. What would 40% more quote conversions be worth to you?'
+
+OFFER 9 — VETERINARY CLINIC REVENUE RECOVERY SYSTEM
+  Deal Size: $10K–$20K  |  Retainer: $800–$1,500/mo  |  Markets: US · UK · Germany · Canada · EU  
+
+The Problem — With Data
+Veterinary clinics have one of the highest undetected revenue leak rates of any service business. Industry data from AVMA and AAHA shows 5–10% of all charges delivered in a consultation are never billed — injections, lab tests, rechecks slip through during a busy shift. 17% of lab tests are never invoiced. No-show rates run at 10–20% of all appointments. And the recall system for annual vaccines, preventive care, and dental checks? Typically non-existent.
+Revenue Leak
+How It Happens
+Annual Cost (Avg Clinic)
+Missed billing
+Charges delivered but not invoiced during busy shift
+$50K–$200K/yr
+No-shows (10–20%)
+No multi-touch reminder system
+$30K–$80K/yr
+No recall system
+Vaccines, dental checks, preventive care never re-booked
+$40K–$100K/yr
+Inventory waste
+Manual tracking = 20–25% spoilage rate
+$20K–$60K/yr
+Phone overload
+Front desk on calls all day — zero revenue activity
+1 FTE salary
+
+What You Build
+Charge capture AI — connects to PIMS, flags any service recorded in notes but missing from invoice
+Voice AI receptionist — handles all inbound booking calls 24/7, integrates with calendar
+Automated recall system — SMS/WhatsApp for vaccine, dental, preventive care reminders
+No-show reducer — 3-day, 1-day, 1-hour reminder sequence, auto-fills cancelled slots from waitlist
+Post-visit follow-up — prescription reminders, recheck alerts, wellness check prompts
+
+How to Reach Them
+Find: RCVS registered practice directory (UK). AVMA member search (US). Google Maps 'veterinary clinic' in any city. Filter for independent practices (not Vets4Pets or VCA chains — they have tech already). Target: 1–5 vets on staff.
+Signal to use: 'Dr [Name], we audited 14 veterinary practices last year. On average they were missing 5–10% of their charges — for a $1M revenue clinic that is $50,000–$100,000 in services delivered but never billed. We built a system that captures all of it. Can I show you?'
+Cold email subject: '[Practice name] — how much in unbilled charges last month?' 3 lines. State the AVMA stat. One CTA.
+Pitch: 'Dr [Name], a $2M revenue clinic misses $150,000–$200,000 per year in charges that were delivered but never billed. On top of that, a 15% no-show rate costs $60,000 more in empty slots. We built a system that recovers both. Most clinics see $8,000–$15,000 recovered in the first 30 days. Our fee is £14,000 once. You recover it in 6–8 weeks. Want to see it live?'
+
+OFFER 10 — RECRUITMENT AGENCY AI SYSTEM
+  Deal Size: $15K–$35K  |  Retainer: $1,500–$3,000/mo  |  Markets: UK · US · Germany · Canada  
+
+The Problem — With Data
+Manual CV screening costs UK organisations £76,020 per year for every 500 applications processed. 50% of recruiter time in a typical agency is spent on zero-output work: triaging CVs, chasing non-responsive candidates, writing the same follow-up emails. Best candidates accept competing offers while the recruiter is still reading CVs. The average agency takes 40+ days to fill a senior role. With AI: 72 hours.
+Cost
+Manual Process
+With AI System
+CV screening (500 apps/yr)
+£76,020/yr per recruiter
+£0 — automated in minutes
+Time-to-hire
+40+ days
+3–7 days for shortlist
+Candidate ghosting
+30–40% of placed candidates ghost
+Comms automated, ghosting halved
+Bad hire rate
+Costs 30% of annual salary
+AI scoring reduces mismatch
+Outreach capacity
+100 candidate messages/day max
+5,000+ automated daily
+
+What You Build
+AI CV screener — parses CVs, scores against job spec, outputs ranked shortlist in minutes
+Candidate pipeline CRM — auto-tags by skill, sector, location, status
+Candidate comms bot — keeps candidates warm during hiring process, reduces ghosting
+Client outreach automation — BD sequences, job order alerts, placement follow-up
+Interview scheduler — AI books interviews between shortlisted candidates and client
+Job description AI — generates first-draft JDs from brief in 2 minutes
+
+How to Reach Them
+Find: REC member directory (UK). LinkedIn 'managing director recruitment agency'. Job boards — agencies posting their own job roles. Target: 3–30 consultants, specialist sector agencies.
+Highest-converting signal: they are hiring a 'resourcer' or 'researcher' role. Message the owner the same day: 'Before you hire that resourcer — we built a system that does the same job in 72 hours. 15 minutes?'
+LinkedIn message: 'How many CVs does your team screen manually per week? We reduced a London agency from 40-day average time-to-hire to 72-hour shortlist. Same consultants, 10x the output. Worth a chat?'
+Pitch: 'You have consultants spending 4 hours a day reading CVs that 80% of the time don't even get to interview. That is 20 hours a week per consultant — at £35,000 salary, you are spending £14,000/year per person on work that produces zero placements. We cut that to 30 minutes a day. Shortlist ready in 72 hours. Your consultants spend the rest of the time closing clients. Want to see it in action with a real job spec?'
+
+OFFER 11 — FREIGHT BROKER & LOGISTICS AI SYSTEM
+  Deal Size: $20K–$40K  |  Retainer: $2,000–$4,000/mo  |  Markets: US · Germany · Canada · EU  
+
+The Problem — With Data
+Freight forwarders are losing approximately 15% of revenue through invoicing discrepancies, missed accessorials, and surcharge mismanagement. One documented case: $120,000 annually lost to unbilled charges and manual billing errors alone. On top of that, slow quoting loses loads — shippers contact 3 brokers and book with whoever responds first. Manual response time: hours. AI response time: under 5 minutes.
+Missed accessorials: detention, fuel surcharges, re-delivery fees never billed — 10–15% of revenue
+Invoice error rate: 3–5% on manual billing — on $2M revenue = $60K–$100K in errors
+Slow quoting: loads go to the broker who responds first — manual is always too late
+Shipment status queries: flood the inbox — each one earns nothing
+Carrier vetting: entirely manual — 2–4 hours per new carrier
+
+What You Build
+AI quote engine — responds to quote requests in under 5 minutes, pulls live market rates
+Accessorial capture bot — tracks every billable charge at shipment level, ensures nothing goes unbilled
+Billing reconciler AI — matches carrier invoices to agreed rates, flags every discrepancy before payment
+Carrier matching engine — AI selects best carrier based on route, price, reliability score
+Client shipment portal — self-service tracking, eliminates 'where is my shipment?' calls entirely
+
+How to Reach Them
+Find: FMCSA broker authority search (US). LinkedIn 'freight broker owner', 'logistics director'. DAT Network. Germany: DSLV member directory. Target: 3–30 staff, doing $500K–$10M revenue.
+Signal: LinkedIn post complaining about shipper payment delays, billing disputes, slow quoting = hot prospect. Comment with value, then DM.
+Cold email: Subject: 'How much did missed accessorials cost you last quarter?' 3 lines. State the 15% revenue leak stat. One CTA.
+Pitch: 'A freight forwarder doing $2M in revenue is losing $120,000 to $300,000 a year in unbilled accessorials, invoice errors, and loads lost to competitors who quoted faster. We built a system that captures every billable charge and responds to quote requests in under 5 minutes. One client recovered $120,000 in the first year. We charge $25,000 for the full system — you are paid back in under 4 months. Worth a 20-minute call?'
+
+OFFER 12 — LETTING AGENT & ESTATE AGENT AI SYSTEM
+  Deal Size: £10K–£22K  |  Retainer: £800–£1,500/mo  |  Markets: UK · Germany · EU  
+
+The Problem — With Data
+More than 23% of UK property transactions fall through, with nearly £392 million in estate agent commissions lost as a result. For a letting agency, the leaks are different but equally painful: missed Rightmove enquiries on evenings and weekends, compliance certificates expiring unnoticed, manual tenancy renewals handled too late, and landlords who feel ignored and switch to a competitor. A missed Friday evening enquiry is a tenancy fee lost.
+Missed enquiries: 40–60% of Rightmove/Zoopla leads come outside business hours
+Compliance failures: EPC, gas cert, EICR, HMO licence — one missed cert = £30,000 fine or contract loss
+Void periods: tenancy not renewed proactively = 100% revenue loss for that property during void
+Landlord churn: no systematic update = landlord feels ignored = competitor wins the management contract
+
+What You Build
+24/7 lead capture bot — responds to Rightmove/Zoopla enquiries instantly, qualifies tenant, books viewing
+Compliance calendar AI — tracks every cert across entire portfolio, alerts 90/30/7 days before expiry
+Tenancy renewal bot — automated renewal sequence starting 4 months before expiry
+Landlord update portal — automated monthly report for every landlord showing rent, maintenance, compliance
+Maintenance request tracker — tenant reports issue → logged, assigned, tracked, landlord updated
+
+How to Reach Them
+Find: Rightmove 'find an agent' → filter for independent agencies (not Foxtons, Purplebricks). LinkedIn 'branch manager letting agent'. Target: 3–50 staff, managing 50–500 properties.
+Signal: Google review saying 'didn't respond quickly' or 'hard to get hold of' = lead capture system broken. Message the owner directly that day.
+Cold email: Subject: '[Agency name] — 3 enquiries you probably missed this weekend.' Body: State the Friday-evening enquiry stat. One CTA.
+Pitch: 'UK estate agents are losing £392 million a year in commissions to fall-throughs and missed enquiries. For an agency your size, 3 missed enquiries a week is £40,000/year in lost fees. We install a system that captures every enquiry, tracks every compliance date, and keeps every landlord updated automatically. Most agencies recover our fee in 8–10 weeks.'
+
+OFFER 13 — HOME CARE & DOMICILIARY CARE AI SYSTEM
+  Deal Size: £15K–£30K  |  Retainer: £1,000–£2,000/mo  |  Markets: UK · Germany · Canada  
+
+The Problem
+Home care agency coordinators spend 5 hours every day on the phone filling shifts manually. That is one full working day per week per coordinator, producing zero care hours. A CQC inspection that gives an 'Inadequate' or 'Requires Improvement' rating can suspend a local authority contract worth £200,000–£500,000 per year. Compliance failures are almost always caused by manual tracking and human error — the exact problem AI eliminates.
+Coordinator spends 5hrs/day filling shifts — equivalent to £28K–£40K salary producing zero care delivery
+Caregiver no-shows unmanaged — coordinator finds out at 8am from the client, emergency fill takes 2hrs
+CQC compliance tracking: DBS renewals, training expiry, medication competencies — all manual
+Family communication: minimal and reactive — families call to check on relative, each call 10–15 min
+Staff turnover 30%+ in care sector — each replacement costs £3K–£5K
+
+What You Build
+AI shift scheduler — matches carers to shifts automatically, alerts to gaps 48hrs in advance
+CQC compliance tracker — DBS, training certs, medication competencies all tracked with automated alerts
+Family update portal — families see visit logs, care notes, and medication records in real time
+Carer engagement bot — weekly WhatsApp check-ins, flags wellbeing issues early
+Incident report AI — voice-to-text incident logging, auto-formatted for CQC requirements
+
+How to Reach Them
+Find: CQC registered provider search (UK — free public database). Filter for agencies with 'Requires Improvement' or recent inspection — they need help urgently. LinkedIn 'registered manager domiciliary care'. Skills for Care member directory.
+Highest-converting signal: CQC inspection report showing 'Requires Improvement' for safe or well-led. This is public data. Message the owner within 48hrs of the report being published with your compliance angle.
+Cold email: Subject: '[Agency name] — your coordinator is spending 5 hours a day on something we can do in 20 minutes.' Body: State the shift-filling time stat. One CTA.
+Pitch: 'Your coordinator is spending 5 hours a day just filling shifts. That is one entire working day per week — £28,000/year in salary for work that produces zero care hours. On top of that, one failed CQC inspection can suspend a local authority contract worth £500,000/year. We built a system that fills shifts automatically and tracks every compliance date so you never miss one. Most care agencies recover our fee in the first 3 months in saved coordinator time alone.'
+
+OFFER 14 — FUNERAL HOME AI SYSTEM
+  Deal Size: $12K–$25K  |  Retainer: $600–$1,200/mo  |  Markets: US · UK · Germany · Canada  
+
+The Problem
+Funeral home profits are down 37% industry-wide (NFDA 2024). The reason is not falling demand — it is rising overhead. Every case involves 30–50 documents, supplier coordination, family communication, obituary writing, and invoicing — all done manually. A typical independent funeral director handles 150–200 cases per year. That is 150–200 obituaries written by hand. 150–200 families calling for status updates. 150–200 sets of supplier emails. And zero systems to manage any of it.
+Family communication: 5–8 phone calls per case asking for status updates — 20+ hours/week of staff time
+Obituary writing: 45–90 minutes per case manually — for 150 cases/year that is 225 hours
+Pre-need lead follow-up: zero — families who enquire about pre-planning never get nurtured
+Aftercare: no follow-up after funeral — families never prompted for referrals or reviews
+Supplier coordination: emails and calls for every case — no system, no tracking
+
+What You Build
+Family communications portal — families see arrangement status, documents, funeral details in real time
+Obituary AI drafter — intake form → AI draft in 10 minutes, staff review and approve
+Supplier coordination bot — tracks every supplier booking and confirmation per case
+Pre-need lead nurture sequence — 6-month educational email sequence for enquirers
+Aftercare and review bot — 6-week post-funeral follow-up, grief resources, gentle review request
+Invoice and document generation AI — reduces admin per case by 60–70%
+
+How to Reach Them
+Find: NFDA member directory (US). NAFD / SAIF members (UK). Google Maps 'funeral director [city]' — almost all are independent family-run operations. Owner picks up the phone 90% of the time.
+Cold call is most effective here — funeral directors are not on LinkedIn much. Call the home directly. Ask for the owner or funeral director. Mention you work specifically with independent funeral homes.
+Cold call opener: 'Hi, is [owner name] available? I work specifically with independent funeral homes on reducing admin overhead so your staff can focus on families. I have a 10-minute call that shows exactly what I mean. Worth it?'
+Industry event strategy: NFDA conference (US), NAFD conference (UK). Attend as a guest. One event = 20 conversations = 3–5 follow-up calls with qualified owners.
+Pitch: 'Funeral home profits are down 37%. The ones surviving are the ones who have stopped doing everything manually. Your staff spend hours on the phone with families asking for updates, hours writing obituaries, and hours chasing suppliers. We built a system that handles all of that automatically — families get a branded portal with real-time updates, obituaries drafted in 10 minutes, and every satisfied family gets a follow-up that turns them into a referral. This is the system the national chains have. We make it available to independent homes. $15,000 once, yours forever.'
+
+
+  SECTION C — AUTOPILOT & AGENCY SYSTEMS  
+  Packaged offers, autopilot machines, and systems that generate revenue while you sleep  
+OFFER 15 — AI APPOINTMENT ENGINE PACKAGE
+  Productised Package  |  $8K–$15K  |  Retainer $1,500–$2,500/mo  
+The fastest-closing, most universally applicable offer in your portfolio. Any business that lives on bookings needs this. One system, sold to thousands of businesses in the same category.
+What Is Included
+AI voice/chat receptionist — 24/7 inbound handling
+Missed call → instant text-back (under 60 seconds)
+Lead to calendar booking in under 5 minutes
+Automated reminders: SMS, email, WhatsApp — day before, morning of, 1 hour before
+No-show re-booking flow — immediate follow-up on every missed appointment
+CRM integration — GoHighLevel or custom
+Weekly analytics dashboard — calls handled, bookings made, no-shows reduced
+Sectors to Sell This To
+Dental clinics · Cosmetic practices · Physiotherapy · Optometry · Veterinary — all UK/US/EU
+Law firms (personal injury, immigration, family) — consultation booking
+Financial advisors and mortgage brokers — discovery call booking
+Auto repair / MOT garages — service booking and MOT reminder
+Any trade or home service business taking appointments
+Why This Closes Fast
+The problem is universal, the ROI math is instant, and you can calculate their exact loss on the call. 'You are seeing X patients a day at £Y per appointment with a Z% no-show rate. That is £[calculated] per month in empty slots. We charge £12,000 once and you recover it in [weeks]. Shall we proceed?'
+
+OFFER 16 — AI LEAD CONVERSION SYSTEM PACKAGE
+  Productised Package  |  $12K–$22K  |  Retainer $1,500–$2,500/mo  
+For anyone paying for leads that go cold. The mortgage broker proof point closes this every time: same leads, 2.7x more revenue, 60 days.
+What Is Included
+Instant lead response bot — responds in under 5 minutes, 24/7
+Multi-touch nurture: email, SMS, WhatsApp sequence over 30 days
+Lead scoring and qualification AI — ranks prospects by likelihood to convert
+Auto-booking — qualified leads booked into calendar automatically
+Pipeline dashboard — your team sees every lead and its status in real time
+Unresponsive lead re-engagement at day 30, 60, 90 — never let a lead die permanently
+Sectors to Sell This To
+Mortgage brokers and IFAs — highest-paying, most urgent
+Solar and energy companies — paying £30–£100 per lead, low conversion
+Home services (roofing, HVAC, windows) — buying leads that get ignored
+Recruitment agencies — candidate and client outreach conversion
+Any business running paid ads and not following up leads fast enough
+
+OFFER 17 — AI OPERATIONS OVERHAUL PACKAGE
+  Custom Build  |  $20K–$35K  |  Retainer $2,000–$4,000/mo  
+For larger businesses where manual admin is eating 20–40% of operational cost. The Pannasuna proof point is your strongest asset here — 100 hours saved per month is a number every business owner understands.
+What Is Included
+Full workflow audit and AI opportunity mapping
+Custom AI SaaS built for your exact operational model (ClawdotBot / OpenClaw)
+Document AI — summarise, classify, extract, generate compliance documents
+Web scraper for high-intent prospect identification
+Team training and full SOPs
+Ongoing retainer, system monitoring, and feature development
+Proof Points to Use in Every Pitch
+Pannasuna Chit Funds: 100+ working hours saved per month, custom CRM, payment automation
+IT company: web scraper for high-intent customer identification
+Jammi Pharma: ecom store with AI chatbot
+VS Hospitals / AM Hospital: AI voice calling agent
+
+OFFER 18 — AI SDR RENTAL (REPLACE YOUR SALES TEAM)
+  $15K–$25K Build  |  $3,000–$5,000/mo Retainer  |  Saves client $60K–$80K/yr vs human SDR  
+
+The Comparison That Closes This
+Metric
+5 Human SDRs
+1 AI SDR System (HyperWrite)
+Accounts researched/day
+250 (50 per person)
+1,000+
+Personalised emails/day
+500 (100 per person)
+5,000+
+Channels covered
+2 (email + LinkedIn)
+5 (email, LinkedIn, SMS, voice, ads)
+Annual cost (fully loaded)
+$500K–$700K
+$36K–$60K (tools + retainer)
+Conversion rate
+Baseline
+7x higher (Landbase data)
+Works weekends/evenings
+No
+Yes — 24/7
+
+What You Build
+Scout agent — finds ICP-matched prospects from Google Maps, LinkedIn, Apollo, directories
+Researcher agent — checks website, reviews, LinkedIn, pain signals for personalisation
+Writer agent — generates unique personalised email and LinkedIn DM per prospect
+Sender agent — deploys via Instantly (email) and Heyreach (LinkedIn), tracks all engagement
+Qualifier agent — handles all replies with AI, answers questions, books calls
+Briefer agent — sends you a 1-page briefing before every booked call
+How to Sell This
+Target: B2B companies with 1–5 person sales team, SaaS companies scaling outbound, agencies that rely on referrals and want to add outbound, any company that just posted an SDR job.
+Watch for SDR or BDR job postings — contact the hiring manager the same day.
+Email: 'Before you hire that SDR — we built a system that does 10x the work for 1/3 the cost. 15 minutes?'
+Pitch: 'You are about to pay $120,000/year for a human SDR who will book 8–15 meetings per month if they are good. Our AI SDR costs $4,000/month — $48,000/year — and books 30–60 meetings per month, 24/7, with no sick days, no quota drama, and no resignation. You save $72,000/year and triple the output. Want to see it running live?'
+
+OFFER 19 — THE WEBSITE HUNTER (AUTOPILOT CLIENT ACQUISITION)
+  Agency Revenue Machine  |  Target: $43K–$85K/month  |  Operates on autopilot after setup  
+
+How This System Works
+46% of small businesses have no website. There are 30 million+ businesses in the US alone with no web presence. You scrape them, build their website in 60 seconds, send them the live link, and collect the booking when they call to claim it. You attend the call, present the full offer, close. Everything else is automated.
+The 5-Agent Pipeline
+Agent
+What It Does
+Tool
+Agent 1 — Hunter
+Scrapes Google Maps for businesses with no website. Filters by category, reviews (20+), rating (3.5+). Outputs 500–2,000 verified prospects/day with owner name, email, phone.
+Scrap.io, Clay
+Agent 2 — Builder
+Auto-generates a website for each business using their Google Maps data — name, photos, reviews, address, category. Takes 60 seconds per site. Site is live on a subdomain.
+Durable.co, Framer AI
+Agent 3 — Outreach
+Sends personalised email: 'I built a website for [Business Name] — it's live right now at [link].' Highest open rate in cold email — something real to click.
+Instantly, Smartlead
+Agent 4 — Follow-Up
+Day 1 email, Day 3 SMS, Day 5 email 2, Day 8 AI voicemail drop, Day 14 final email. 5 touches, fully automated.
+Twilio, Bland AI, Instantly
+Agent 5 — Booker
+Any positive reply or link click → booking flow. Cal.com with pre-qualification intake. You receive briefing before every call.
+Cal.com, n8n
+
+The Revenue Math
+Metric
+Number
+Businesses contacted per day (automated)
+500
+Email open rate (personalised + website preview)
+35–45%
+Reply / interest rate
+8–12%
+Calls booked per week
+15–25 calls
+Close rate (pre-qualified, seen website)
+30–40%
+Deals closed per week
+5–8 deals
+Average deal value (website + chatbot + booking system)
+$2,500–$5,000
+Monthly revenue at target rate
+$43,000–$85,000
+
+On-Call Upsell Script
+Start: 'We already built your website — that is $1,500.'
+Upsell 1: 'Add the AI chatbot and booking system — full package at $4,500.'
+Upsell 2: 'Monthly retainer for SEO, Google Reviews bot, and maintenance — $800/month.'
+Total first-year client value: $12,100  |  Tool cost to run the whole system: ~$1,200/month
+
+OFFER 20 — INDUSTRY SAAS REPLICATOR
+  $25K–$40K First Build  |  Resell to 50–200 businesses in the same sector  |  90%+ margin on resales  
+
+The Model
+Build one AI SaaS for one industry. Document everything. Productise. Then sell the same system to every other business in that industry. The first client funds the build. Every client after that is near-pure profit.
+Proven Verticals Ready to Replicate
+Your Existing System
+Target Market Size
+Resale Price
+$1M ARR at
+VS/AM Hospital Voice Agent
+50,000+ private clinics in India
+₹8L–₹15L
+67–125 clients
+Pannasuna CRM System
+100,000+ chit fund/NBFC operators India
+₹15L–₹25L
+40–67 clients
+Jammi Pharma Ecom AI
+200,000+ D2C/pharma ecom stores India
+₹8L–₹12L
+83–125 clients
+FixDirect Lead Gen Platform
+30,000+ recruitment agencies UK alone
+$15K–$25K
+40–67 clients
+VetOS (based on Offer 9)
+130,000 vet clinics globally
+$12K–$18K
+56–83 clients
+
+The Build-Once-Sell-Many Process
+Close first client in target vertical. Build full system. Charge full price ($20K–$40K).
+Document every component: architecture, prompts, integrations, training data, onboarding SOP.
+Productise: name the system (VetOS, CareOS, RecruitOS), create a demo video, build a one-page case study.
+Outreach: LinkedIn content targeting the sector + cold email to the industry directory + one conference per year.
+Resale: deploy the same system to client 2–50 in 14 days instead of 21, at 80%+ margin.
+The HyperWrite Rule: Build one system for one client. Document every step. Then sell that exact system to 10 more businesses in the same industry. You are not doing custom work — you are productising repeatable outcomes.
+
+
+  OFFERS SUMMARY  
+
+#
+Offer
+Deal Size
+Retainer/mo
+Markets
+Close Speed
+1
+AI Voice Calling Agent
+$8K–$22K
+$800–$2K
+IN UK US EU
+Fast — 1–2 calls
+2
+AI Chatbot System
+$8K–$18K
+$800–$1.8K
+Global
+Fast — 1–2 calls
+3
+Ecommerce AI Platform
+$12K–$25K
+$1.2K–$2.5K
+IN UK US
+Medium — 2–3 calls
+4
+Custom CRM & Ops AI
+$20K–$40K
+$1.5K–$3.5K
+IN UK EU
+Medium — 3–4 calls
+5
+AI Lead Gen Platform
+$15K–$30K
+$3K–$6K
+US UK EU CA
+Medium — 2–3 calls
+6
+Law Firm AI Intake
+$15K–$30K
+$1.5K–$2.5K
+UK US
+Fast — 1–2 calls
+7
+Financial Services AI
+$20K–$35K
+$2K–$3.5K
+UK US CA
+Medium — 2–3 calls
+8
+Home Services AI
+$8K–$18K
+$600–$1.2K
+US UK CA
+Very Fast — 1 call
+9
+Vet Revenue Recovery
+$10K–$20K
+$800–$1.5K
+US UK DE CA
+Fast — 1–2 calls
+10
+Recruitment Agency AI
+$15K–$35K
+$1.5K–$3K
+UK US DE CA
+Fast — 1–2 calls
+11
+Freight Broker AI
+$20K–$40K
+$2K–$4K
+US DE CA EU
+Medium — 2–3 calls
+12
+Letting Agent AI
+£10K–£22K
+£800–£1.5K
+UK DE EU
+Fast — 1–2 calls
+13
+Home Care AI
+£15K–£30K
+£1K–£2K
+UK DE CA
+Medium — 2–3 calls
+14
+Funeral Home AI
+$12K–$25K
+$600–$1.2K
+US UK DE CA
+Fast — 1 call
+15
+Appointment Engine Pkg
+$8K–$15K
+$1.5K–$2.5K
+Global
+Very Fast — 1 call
+16
+Lead Conversion Pkg
+$12K–$22K
+$1.5K–$2.5K
+Global
+Fast — 1–2 calls
+17
+Ops Overhaul Pkg
+$20K–$35K
+$2K–$4K
+Global
+Slow — 3–5 calls
+18
+AI SDR Rental
+$15K–$25K
+$3K–$5K
+US UK EU
+Medium — 2–3 calls
+19
+Website Hunter Machine
+$2.5K–$5K/deal
+$800/mo retainer
+US UK
+Autopilot
+20
+Industry SaaS Replicator
+$25K–$40K
+$2K–$4K
+Global
+Slow — strategy sell
+
+HyperWrite — AI Systems Agency  |  Chennai, India  |  Serving India · UK · US · Europe
+Never sell AI. Sell the outcome they are already losing money on.

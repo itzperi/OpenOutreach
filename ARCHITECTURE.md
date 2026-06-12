@@ -24,6 +24,7 @@ Docker `start` script handles only Xvfb/VNC setup, then `exec python manage.py r
 - `onboard` — standalone onboarding (interactive or `--non-interactive` with `--config-file` / individual flags).
 - `setup_crm` — idempotent CRM bootstrap (default Site).
 - `add_seeds` — add seed LinkedIn profile URLs to a campaign.
+- `setup_offers` — parse the offers document, setup the LinkedIn profile, configure Google Gemini LLM provider, and create 20 campaigns with pre-defined search keywords.
 
 ## Onboarding (`onboarding.py`)
 

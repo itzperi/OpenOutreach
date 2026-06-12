@@ -95,9 +95,16 @@ make setup
 
 ### 2. Run the Daemon
 
+Using `make` (if installed):
 ```bash
 make run
 ```
+
+Or natively on Windows (using the virtual environment):
+```powershell
+.venv\Scripts\python manage.py rundaemon
+```
+
 The interactive onboarding will prompt for LinkedIn credentials, LLM API key, and campaign details on first run. Fully resumable — stop/restart anytime without losing progress.
 
 ### 3. View Your Data (CRM Admin)
@@ -105,10 +112,12 @@ The interactive onboarding will prompt for LinkedIn credentials, LLM API key, an
 OpenOutreach includes a full CRM web interface powered by DjangoCRM:
 ```bash
 # Create an admin account (first time only)
-python manage.py createsuperuser
+.venv\Scripts\python manage.py createsuperuser
 
 # Start the web server
 make admin
+# Or natively on Windows:
+.venv\Scripts\python manage.py runserver
 ```
 Then open:
 - **Django Admin:** http://localhost:8000/admin/

@@ -133,11 +133,26 @@ def _build_cohere(cfg):
 def _build_openai_compatible(cfg):
     if not cfg.llm_api_base:
         raise ValueError("LLM_API_BASE is required for the openai_compatible provider.")
+    from openai import AsyncOpenAI
     from pydantic_ai.models.openai import OpenAIModel
     from pydantic_ai.providers.openai import OpenAIProvider
-    return OpenAIModel(cfg.ai_model, provider=OpenAIProvider(
-        base_url=cfg.llm_api_base, api_key=cfg.llm_api_key,
-    ))
+
+    class OpenRouterAsyncOpenAI(AsyncOpenAI):
+        def __init__(self, *args, **kwargs):
+            super().__init__(*args, **kwargs)
+            original_create = self.chat.completions.create
+
+            async def wrapped_create(*args, **kwargs):
+                if "max_tokens" not in kwargs:
+                    kwargs["max_tokens"] = 4000
+                return await original_create(*args, **kwargs)
+
+            self.chat.completions.create = wrapped_create
+
+    client = OpenRouterAsyncOpenAI(
+        base_url=cfg.llm_api_base, api_key=cfg.llm_api_key, max_retries=_MAX_RETRIES
+    )
+    return OpenAIModel(cfg.ai_model, provider=OpenAIProvider(openai_client=client))
 
 
 _PROVIDER_BUILDERS: dict[str, Callable] = {

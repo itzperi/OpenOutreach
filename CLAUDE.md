@@ -24,6 +24,7 @@ make build / make up / make stop / make logs / make up-view
 make setup    # install deps + browsers + migrate + bootstrap CRM
 make run      # run daemon
 make admin    # Django Admin at localhost:8000/admin/
+python manage.py setup_offers  # Parse offers document and setup LinkedIn profile + 20 campaigns
 
 # Testing
 make test / make docker-test
